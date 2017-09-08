@@ -1,2 +1,2 @@
 ![Magento Hacks: Skyrocket Your eCommerce Sales](https://www.mobicommerce.net/wp-content/uploads/2017/07/magento-hack-skyrocket-ecommerce-sales-mobicommerce.png)
-Here are a few Magento-Hacks of getting more eCommerce sales...http://bit.ly/2tZQOmr
+Here are a few Magento-Hacks of getting more eCommerce sales - http://bit.ly/2tZQOmr
